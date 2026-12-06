@@ -1,5 +1,5 @@
 1
-Iloilo City Evacuation Center
+Municipal Evacuation Center
 Evacuation Center
-1000
+500
 7
